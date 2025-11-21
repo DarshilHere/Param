@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - Serene Garden Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="specials.html">Specials</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+            <li><a href="reviews.html" class="active">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="header">
+        <h1>Customer Reviews</h1>
+        <p>Hear from our beloved guests</p>
+    </div>
+
+    <div class="container">
+        <div class="content-section">
+            <h2>What Our Customers Say</h2>
+            
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Priya Sharma</span>
+                    <span class="rating">★★★★★</span>
+                </div>
+                <p>"Absolutely love this place! The Garden Mocha Delight is my go-to drink. The ambiance is so peaceful and perfect for working on my laptop. The staff is incredibly friendly and remembers my order. It's become my second home!"</p>
+                <p style="color: #888; margin-top: 0.5rem; font-size: 0.9rem;">Visited on: November 10, 2024</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Rahul Mehta</span>
+                    <span class="rating">★★★★★</span>
+                </div>
+                <p>"Best cafe in the city, hands down! The Triple Chocolate Brownie is heaven in every bite. I brought my team here for a meeting and everyone was impressed by the atmosphere and quality of food. Will definitely be back!"</p>
+                <p style="color: #888; margin-top: 0.5rem; font-size: 0.9rem;">Visited on: November 8, 2024</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Ananya Desai</span>
+                    <span class="rating">★★★★★</span>
+                </div>
+                <p>"Serene Garden is my favorite spot for weekend brunch. The Red Velvet Cheesecake is to die for! The live music on Fridays creates such a wonderful atmosphere. Every visit feels like a mini vacation from the chaos of life."</p>
+                <p style="color: #888; margin-top: 0.5rem; font-size: 0.9rem;">Visited on: November 5, 2024</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Vikram Singh</span>
+                    <span class="rating">★★★★☆</span>
+                </div>
+                <p>"Great coffee and lovely interior design. The Serene Sunrise Latte lives up to its name - beautiful presentation and delicious taste. Only wish they had more parking space, but it's worth the short walk!"</p>
+                <p style="color: #888; margin-top: 0.5rem; font-size: 0.9rem;">Visited on: November 3, 2024</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Meera Patel</span>
+                    <span class="rating">★★★★★</span>
+                </div>
+                <p>"I celebrated my birthday here and the staff made it so special! They surprised me with a complimentary dessert and sang for me. The food quality is exceptional and the coffee tasting workshop was so informative. Highly recommend!"</p>
+                <p style="color: #888; margin-top: 0.5rem; font-size: 0.9rem;">Visited on: October 28, 2024</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Arjun Kapoor</span>
+                    <span class="rating">★★★★★</span>
+                </div>
+                <p>"As a coffee enthusiast, I'm impressed by their bean selection and brewing techniques. The baristas really know their craft. The Midnight Garden Tea is also surprisingly good! Perfect place for both coffee lovers and tea enthusiasts."</p>
+                <p style="color: #888; margin-top: 0.5rem; font-size: 0.9rem;">Visited on: October 25, 2024</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>Share Your Experience</h2>
+            <p>We'd love to hear about your visit to Serene Garden Cafe! Your feedback helps us improve and lets other customers know what to expect.</p>
+            
+            <form>
+                <div class="form-group">
+                    <label for="review-name">Your Name *</label>
+                    <input type="text" id="review-name" name="review-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-email">Email Address *</label>
+                    <input type="email" id="review-email" name="review-email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="rating">Rating *</label>
+                    <select id="rating" name="rating" required>
+                        <option value="">Select rating</option>
+                        <option value="5">★★★★★ (Excellent)</option>
+                        <option value="4">★★★★☆ (Very Good)</option>
+                        <option value="3">★★★☆☆ (Good)</option>
+                        <option value="2">★★☆☆☆ (Fair)</option>
+                        <option value="1">★☆☆☆☆ (Poor)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-text">Your Review *</label>
+                    <textarea id="review-text" name="review-text" placeholder="Tell us about your experience at Serene Garden..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="visit-date">Date of Visit</label>
+                    <input type="date" id="visit-date" name="visit-date">
+                </div>
+
+                <button type="submit">Submit Review</button>
+            </form>
+        </div>
+
+        <div class="content-section">
+            <h2>Overall Rating</h2>
+            <div style="text-align: center; padding: 2rem;">
+                <p style="font-size: 3rem; color: #dc1414; font-weight: bold;">4.8/5.0</p>
+                <p style="font-size: 1.5rem; color: #ffd700;">★★★★★</p>
+                <p style="color: #b0b0b0;">Based on 247 reviews</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Serene Garden Cafe. All rights reserved.</p>
+        <p>Crafted with passion and precision</p>
+    </footer>
+</body>
+</html>

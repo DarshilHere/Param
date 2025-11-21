@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation - Serene Garden Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="specials.html">Specials</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="reservation.html" class="active">Reservation</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="header">
+        <h1>Make a Reservation</h1>
+        <p>Secure your spot in paradise</p>
+    </div>
+
+    <div class="container">
+        <div class="content-section">
+            <h2>Reserve Your Table</h2>
+            <p>Planning a visit? Reserve your table in advance to ensure you have the perfect spot waiting for you. Whether it's a quiet corner for work or a group gathering with friends, we'll make sure your experience is seamless.</p>
+            
+            <form>
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Reservation Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Reservation Time *</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests *</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="seating">Seating Preference</label>
+                    <select id="seating" name="seating">
+                        <option value="">Select preference</option>
+                        <option value="indoor">Indoor Seating</option>
+                        <option value="window">Window Side</option>
+                        <option value="private">Private Corner</option>
+                        <option value="outdoor">Outdoor Garden</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="occasion">Special Occasion (Optional)</label>
+                    <select id="occasion" name="occasion">
+                        <option value="">Select occasion</option>
+                        <option value="birthday">Birthday</option>
+                        <option value="anniversary">Anniversary</option>
+                        <option value="business">Business Meeting</option>
+                        <option value="other">Other Celebration</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="requests">Special Requests</label>
+                    <textarea id="requests" name="requests" placeholder="Any dietary restrictions, special arrangements, or additional information..."></textarea>
+                </div>
+
+                <button type="submit">Confirm Reservation</button>
+            </form>
+        </div>
+
+        <div class="content-section">
+            <h2>Reservation Guidelines</h2>
+            <div class="grid-item">
+                <h3>Booking Policy</h3>
+                <p>• Reservations can be made up to 30 days in advance</p>
+                <p>• Please arrive within 15 minutes of your reservation time</p>
+                <p>• Tables are held for 15 minutes past reservation time</p>
+                <p>• For groups larger than 10, please call us directly</p>
+            </div>
+            <div class="grid-item" style="margin-top: 1.5rem;">
+                <h3>Cancellation Policy</h3>
+                <p>• Free cancellation up to 2 hours before reservation</p>
+                <p>• Please notify us if you need to cancel or modify</p>
+                <p>• Call us at +91 98765 43210 for same-day changes</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>Walk-ins Welcome!</h2>
+            <p>Don't have a reservation? No problem! While we recommend booking ahead for busy periods, we always do our best to accommodate walk-in guests. Most weekday afternoons have immediate availability.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Serene Garden Cafe. All rights reserved.</p>
+        <p>Crafted with passion and precision</p>
+    </footer>
+</body>
+</html>
